@@ -1,0 +1,27 @@
+import random
+en_cours= True
+mot = "Generateur de phrases".upper()
+while en_cours:
+    print("--------------------------------------------------------------------------------------------------")
+    print(mot)
+    print("--------------------------------------------------------------------------------------------------")
+    x=input("Veux tu generer des phrases ou quitter (nombre de phrases à generer ou Q pour Quitter) : ")
+    print("--------------------------------------------------------------------------------------------------")
+
+    if x == "Q":
+        break
+    else:
+        x=int(x)
+        for i in range(x):
+            sujets = ["Le dragon", "Un pirate", "Ma grand-mère", "Un robot", "Capucine", "Théo", "Emma", "Léo", "Arthur", " une ninja"]
+
+            verbes = ["mange", "construit", "cherche", "vole","achète", "voit", "vends", "a", ]
+
+            objets = ["une pizza", "un trésor", "une voiture", "un ordinateur", "des cartes Anki", "de la motivation", "une tablette", "une table", "une pomme"]
+
+            phrase = random.choice(sujets) + " " + random.choice(verbes) + " " + random.choice(objets)
+
+            print(phrase)
+            x-1
+
+print("Merci d'avoir utilisé notre programme")
